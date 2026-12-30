@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For You</title>
+  <style>
+    :root {
+      --bg: #faf8f6;
+      --card: #ffffff;
+      --text: #22201e;
+      --muted: #665f5a;
+      --accent: #2c2825;
+      --accent-text: #ffffff;
+      --border: #e8e2dc;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #161514;
+        --card: #1f1d1b;
+        --text: #f3efe9;
+        --muted: #a69f98;
+        --accent: #f3efe9;
+        --accent-text: #161514;
+        --border: #2e2a27;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      background-color: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+      line-height: 1.65;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 440px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.06);
+    }
+
+    .photo {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      display: block;
+    }
+
+    .content {
+      padding: 28px 24px 32px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 1.5rem;
+      font-weight: normal;
+      letter-spacing: 0.01em;
+      margin-bottom: 12px;
+    }
+
+    p {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+
+    .audio-wrap {
+      margin-bottom: 26px;
+      text-align: left;
+    }
+
+    .audio-label {
+      display: block;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 8px;
+      text-align: center;
+    }
+
+    audio {
+      width: 100%;
+      height: 44px;
+      border-radius: 999px;
+    }
+
+    .call-btn {
+      display: inline-block;
+      width: 100%;
+      padding: 14px 20px;
+      background: var(--accent);
+      color: var(--accent-text);
+      text-decoration: none;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.95rem;
+      font-weight: 500;
+      border-radius: 10px;
+      transition: opacity 0.2s ease;
+    }
+
+    .call-btn:hover {
+      opacity: 0.9;
+    }
+
+    .note {
+      margin-top: 16px;
+      margin-bottom: 0;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <img src="us.jpg" alt="Us" class="photo" />
+
+    <div class="content">
+      <h1>I'm deeply sorry.</h1>
+      <p>
+        I know I broke your heart, and I take full responsibility for letting my
+       insecurities hurt you and push us here. You didn't deserve that. I pushed you away, but i am still hopeful that we can beat this too.
+        Whenever you're ready, please listen to this.
+      </p>
+
+      <div class="audio-wrap">
+        <span class="audio-label">A voice note for you</span>
+        <audio controls preload="metadata">
+          <source src="imsorry.m4a" type="audio/mpeg" />
+           audio player.
+        </audio>
+      </div>
+
+      <!-- Replace +27000000000 with your phone number -->
+      <a href="tel:+27791746379" class="call-btn">Call Me when you're ready</a>
+            <a href="tel:+27688854052" class="call-btn">For MTN</a>
+      <p class="note">No pressure. I'm here when you are able to talk.</p>
+    </div>
+  </main>
+</body>
+</html>
